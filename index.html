@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectern: help and support</title>
+<style>
+  :root { color-scheme: light dark; --ink: #141a2e; --soft: #5b6480; --accent: #2b3fd6; --bg: #ffffff; --card: #f5f7fc; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eceffa; --soft: #9aa3bf; --accent: #8eaaff; --bg: #10131c; --card: #191d2a; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+  header img { width: 84px; height: 84px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  .soft { color: var(--soft); }
+  .hero { width: 100%; border-radius: 14px; margin: 18px 0 6px; }
+  .card { background: var(--card); border-radius: 14px; padding: 14px 20px; margin: 10px 0; }
+  .card h3 { margin: 4px 0 4px; font-size: 17px; }
+  .card p { margin: 0 0 6px; }
+  a { color: var(--accent); }
+  kbd { font: 600 14px ui-rounded, -apple-system, sans-serif; background: var(--card); border-radius: 6px; padding: 1px 7px; border: 1px solid rgba(127,127,127,.3); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Lectern</h1>
+    <div class="soft">A teleprompter that follows your voice. For Mac.</div>
+  </div>
+</header>
+
+<img class="hero" src="screenshot.png" alt="Lectern following a script while the slide is shown beside it.">
+
+<h2>Getting started</h2>
+<ol>
+  <li>Open Lectern. The first time, it opens an example presentation.</li>
+  <li>Press <kbd>Space</kbd> to step through the script, or click <strong>Start listening</strong> and read it aloud.</li>
+  <li>To make your own, export your slides as a PDF from Keynote, PowerPoint or Google Slides, and choose <strong>File › New from a PDF of Slides</strong>.</li>
+  <li>Type what you will say for each slide in the editing window (<kbd>⌘E</kbd>), and add the questions you expect.</li>
+</ol>
+<p>The full guide is inside the app, under <strong>Help › Lectern Help</strong>.</p>
+
+<h2>Common questions</h2>
+<div class="card">
+  <h3>The script does not follow me.</h3>
+  <p>Allow the microphone and speech recognition in System Settings › Privacy &amp; Security. If Lectern says it cannot recognise your accent on this Mac, choose another accent next to <strong>Start listening</strong>, or add the language in System Settings › Keyboard › Dictation.</p>
+</div>
+<div class="card">
+  <h3>How do I show only the slide in a video call?</h3>
+  <p>Share the window called <strong>Lectern Slides</strong> rather than your whole screen. Or choose <strong>Full screen on display 2</strong> under the slide to put it on a projector.</p>
+</div>
+<div class="card">
+  <h3>Lectern cannot hear the other people in my call.</h3>
+  <p>In the Q&amp;A tab, choose <strong>The call's audio</strong>, then allow Lectern in System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording, and quit and reopen Lectern.</p>
+</div>
+<div class="card">
+  <h3>Do I need Claude?</h3>
+  <p>No. Everything works without it. Live answers from Claude are optional and need your own API key from <a href="https://console.anthropic.com">console.anthropic.com</a>.</p>
+</div>
+<div class="card">
+  <h3>Is my voice recorded?</h3>
+  <p>No. Speech is recognised on your Mac and audio is never stored or sent. See the <a href="privacy.html">privacy policy</a>.</p>
+</div>
+
+<h2>Contact</h2>
+<p>For help or feedback, email <a href="mailto:mail@lkavi.com">mail@lkavi.com</a>.</p>
+<p class="soft"><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>

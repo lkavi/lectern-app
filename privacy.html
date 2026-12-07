@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectern: privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --ink: #141a2e; --soft: #5b6480; --accent: #2b3fd6; --bg: #ffffff; --card: #f5f7fc; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eceffa; --soft: #9aa3bf; --accent: #8eaaff; --bg: #10131c; --card: #191d2a; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 64px; height: 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+  h2 { font-size: 20px; margin: 34px 0 8px; }
+  p, li { color: var(--ink); }
+  .soft { color: var(--soft); }
+  .card { background: var(--card); border-radius: 14px; padding: 16px 20px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Lectern privacy policy</h1>
+    <div class="soft">Last updated 7 December 2026</div>
+  </div>
+</header>
+
+<div class="card">
+  <p><strong>In short:</strong> Lectern has no account, no analytics and no tracking. Speech is recognised on your device and audio is never recorded, stored or sent. The only data that ever leaves your device is what you choose to send to Anthropic's Claude when you switch on the optional live answers.</p>
+</div>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li><strong>Your presentations.</strong> Slides, scripts, questions and notes are saved as files where you choose. They are not uploaded anywhere by Lectern.</li>
+  <li><strong>Your voice and the sound of a call.</strong> Lectern listens through the microphone, and if you choose, to the audio of a video call, so that it can follow your script and hear questions. This audio goes straight to Apple's speech recogniser running on your device. It is never recorded, stored or sent anywhere.</li>
+  <li><strong>Your settings.</strong> Preferences such as text size and recent files are kept on your device.</li>
+  <li><strong>Your Claude API key</strong>, if you add one, is kept in your device's Keychain and is only ever sent to Anthropic, to make the requests you ask for.</li>
+</ul>
+
+<h2>What is sent, and only if you switch it on</h2>
+<p>Lectern can suggest answers to questions using Claude, a service of Anthropic. This feature is off until you switch it on, and Lectern asks for your consent first. While it is on, each time a question is heard Lectern sends the following to Anthropic's Claude API, using your own API key:</p>
+<ul>
+  <li>the words of the question, as transcribed on your device;</li>
+  <li>your script, your prepared questions and answers, and any knowledge files you have added to the presentation.</li>
+</ul>
+<p>Audio is never sent. The request goes directly from your device to Anthropic. The developer of Lectern does not receive, see or store it. Anthropic handles this data under its own terms and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. You can switch live answers off at any time, and remove your API key in Lectern's settings.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. The developer of Lectern does not run any server for the app and receives no personal data, usage data, crash data or identifiers from it.</p>
+
+<h2>Children</h2>
+<p>Lectern is not directed at children and collects no data from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:mail@lkavi.com">mail@lkavi.com</a></p>
+</main>
+</body>
+</html>
